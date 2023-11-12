@@ -15,6 +15,7 @@
 ## Introduction
 
 Excy is a Python tool designed to simplify the process of comparing and extracting data from Excel files. Excy offers a user friendly interface from which the user can select on how to proceed with excy. This wiki provides documentation and guides on installing, using, and contributing to the Excy project.
+
 During the Excel comparison operation, Excy will identify the column value and prompt the user to select the column name of his or her preference. Once the answer is given, Excel will go ahead and check for the existence of values from the first Excel to the second Excel. Excy is more tailored towards identifying similar values in similar Excel, for example, to compare the list of older employees to that of newer ones to understand who all are still working with the company after so many years 😄. During both operations, Excy will print the entire row where it has found a match.
 Duri
 
