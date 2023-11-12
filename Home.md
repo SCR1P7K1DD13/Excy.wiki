@@ -25,7 +25,7 @@ To use Excy, follow these simple steps:
 1. Clone the repository to your local machine:
    ```bash
    git clone https://github.com/SCR1P7K1DD13/Excy.git
-   cd eExcy
+   cd Excy
    ```
 
 2. Install the required dependencies:
